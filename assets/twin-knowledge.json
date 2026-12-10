@@ -1,0 +1,30 @@
+[
+  {
+    "keywords": ["biggest", "win", "impact", "achievement", "coupang", "regression"],
+    "answer": "At Coupang, I built a Playwright/TypeScript framework from scratch covering 200+ UI scenarios across Search, PLP, Cart, Checkout, and Core Transportation with parallel CircleCI quality gates—cutting manual regression hours by ~60%. I also led distributed JMeter tests for 10,000+ concurrent users, helping raise API throughput by 33% (1,500 → 2,000+ TPS) and lower latency by 30–40%."
+  },
+  {
+    "keywords": ["ai", "mcp", "claude", "cursor", "windsurf", "agent", "copilot"],
+    "answer": "I use Claude Code, Cursor, Windsurf, and Model Context Protocol (MCP) integrations for framework refactoring, spec-to-test generation, root-cause failure triage, and code review—achieving a 25–50% productivity improvement. In my open-source Playwright + AI Quality Platform, I built a working stdio MCP server (qa-mcp-copilot) that triages Playwright JSON reports and enforces deterministic CI release gates."
+  },
+  {
+    "keywords": ["playwright", "selenium", "cypress", "migration", "fidelity"],
+    "answer": "At Fidelity Investments, I led the migration from Selenium/Java/TestNG to Playwright/TypeScript, cutting execution time by 30% and increasing coverage by 25%. At Prudential Insurance, I also evaluated Cypress vs. Playwright and chose Playwright for stronger multi-tab, cross-browser (Chromium/Firefox/WebKit), trace debugging, and hybrid API/UI network interception."
+  },
+  {
+    "keywords": ["load", "performance", "jmeter", "tps", "latency", "grafana", "prometheus", "dynatrace"],
+    "answer": "I design distributed JMeter workloads (10,000+ concurrent users) with SLA baselines and percentile latency analysis, using Grafana, Prometheus, Dynatrace, and New Relic to isolate bottlenecks. At Coupang, this work drove a 33% API throughput gain (1,500 → 2,000+ TPS) and 30–40% lower latency."
+  },
+  {
+    "keywords": ["api", "contract", "wiremock", "pact", "rest", "assured", "kafka", "mainframe"],
+    "answer": "I have deep backend QA experience using REST Assured, Postman, WireMock (response templating, stub priority, fault injection, record-playback), Pact & Pact Broker for consumer-driven contracts, Kafka event validation, SQL data integrity checks, and mainframe-to-web consistency testing at Prudential Insurance."
+  },
+  {
+    "keywords": ["ci", "cd", "circleci", "jenkins", "github", "docker", "aws", "sharding"],
+    "answer": "I own CI/CD test pipelines end-to-end across CircleCI, GitHub Actions, Jenkins, Docker, and AWS—configuring parallel execution, test sharding, PR smoke checks, nightly regressions, and threshold-based quality gates."
+  },
+  {
+    "keywords": ["available", "join", "notice", "location", "bengaluru", "looking", "role", "contact"],
+    "answer": "I am based in Bengaluru, India and available as an Immediate Joiner for Senior SDET, Lead QA Automation, and Quality Platform Engineering roles. Reach me at kousalya.jeyashree@gmail.com or +91 6381-569766."
+  }
+]
